@@ -1,0 +1,95 @@
+# =====================================
+# Python
+# =====================================
+# Entornos virtuales
+.venv/
+env/
+venv/
+
+# Archivos de configuración y cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.ipynb_checkpoints/
+
+# =====================================
+# R
+# =====================================
+# Carpeta de librerías locales de renv
+renv/
+# Archivos temporales
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+.Rprofile
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+
+# =====================================
+# Jupyter / RMarkdown
+# =====================================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+*.Rproj
+
+# =====================================
+# Bases de datos / SQL
+# =====================================
+*.db
+*.sqlite
+*.sqlitedb
+*.db-journal
+
+# =====================================
+# Datos
+# =====================================
+/data/raw/          # Datos crudos (muy pesados o privados)
+/data/tmp/          # Datos temporales
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+
+# (mantén ejemplos pequeños en data/processed/ si son livianos y no sensibles)
+
+# =====================================
+# Logs y outputs
+# =====================================
+*.log
+*.out
+*.err
+*.tmp
+
+# =====================================
+# IDEs / Editores
+# =====================================
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# RStudio
+*.Rproj.user
+*.Rproj
+
+# PyCharm / JetBrains
+.idea/
+
+# =====================================
+# Sistema operativo
+# =====================================
+.DS_Store
+Thumbs.db
